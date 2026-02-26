@@ -9,7 +9,7 @@
     "start:prod": "node dist/main.js"
   },
   "dependencies": {
-    "@nestjs/common": "^5.0.0",
+    "@nestjs/common": "^11.1.14",
     "@nestjs/core": "^5.0.0",
     "@nestjs/passport": "^1.0.6",
     "passport": "^0.4.0",
@@ -22,9 +22,9 @@
   "devDependencies": {
     "@types/jest": "^20.0.8",
     "@types/node": "^7.0.41",
-    "jest": "^20.0.4",
+    "jest": "^30.2.0",
     "supertest": "^3.0.0",
-    "ts-jest": "^20.0.14",
+    "ts-jest": "^29.4.6",
     "ts-node": "^6.0.0",
     "tslint": "^5.9.1"
   }
