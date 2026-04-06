@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@nestjs/common": "^5.0.0",
-    "@nestjs/core": "^5.0.0",
+    "@nestjs/core": "^11.1.18",
     "@nestjs/graphql": "^3.0.0",
     "apollo-server-express": "^1.2.0",
     "graphql": "^0.11.7",
