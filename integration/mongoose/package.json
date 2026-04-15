@@ -9,7 +9,7 @@
     "start:prod": "node dist/main.js"
   },
   "dependencies": {
-    "@nestjs/common": "^5.0.0",
+    "@nestjs/common": "^11.1.19",
     "@nestjs/core": "^5.0.0",
     "@nestjs/mongoose": "^5.0.0",
     "mongoose": "^5.0.1",
